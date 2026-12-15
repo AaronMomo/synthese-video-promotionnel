@@ -125,7 +125,7 @@ Ca permet aux futurs étudiants en TIM de découvrir le programme de manière di
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
+| 1 | ssdsdf |
 | 2 | ... |
 | 3 | ... |
 
