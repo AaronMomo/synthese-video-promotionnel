@@ -17,8 +17,8 @@ Ce qui est important pour ce public : Utiliser leur créativité et leurs propre
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Présentation du programme TIM / 2023-2024 (Cégep de Lanaudière à L'Assomption) | Vidéo réalisée par des étudiants du programme | ... | ... |
-| Programme DEC en TIM (Cégep Édouard-Montpetit) | Présenté par un intervenant, permettant de transmettre directement l'information | Présentation plus informative, moins immersive pour le public |  |
+| Présentation du programme TIM / 2023-2024 (Cégep de Lanaudière à L'Assomption) | Vidéo réalisée par des étudiants du programme | Une chanson trop distrayant qui joue tout le long de la vidéo | Une direction moderne et des transitions créatives entre les différents domaines du multimédia |
+| Programme DEC en TIM (Cégep Édouard-Montpetit) | Présenté par un intervenant, permettant de transmettre directement l'information | Présentation plus informative, moins immersive pour le public | Vidéo qui privilégie les démonstrations visuelles et les réalisations étudiantes |
 
 ## 2. Le concept
 
