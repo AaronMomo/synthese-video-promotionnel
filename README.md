@@ -17,14 +17,14 @@ Ce qui est important pour ce public : Utiliser leur créativité et leurs propre
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| sdfsdf | ... | ... | ... |
-| ... | ... | ... | ... |
+| Présentation du programme TIM / 2023-2024 (Cégep de Lanaudière à L'Assomption) | Vidéo réalisée par des étudiants du programme | ... | ... |
+| Programme DEC en TIM (Cégep Édouard-Montpetit) | Présenté par un intervenant, permettant de transmettre directement l'information | Présentation plus informative, moins immersive pour le public |  |
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : ...
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : ...
-- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ...
+- Une phrase (logline : un personnage, un objectif, un obstacle) : un étudiant passionné par la créativité, mais incertain de son orientation scolaire, découvre les nombreuses possibilités du programme TIM.
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Vidéo de 2 à 3 minutes combinant des prises de vue, des animations graphiques, effets visuels, etc.
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ton dynamique et immersif. But: Informer les futurs étudiants et encourager leur intérêt dans les différentes domaines du programme et à s'inscrire.
 
 ### Les éléments importants appliqués au projet
 
