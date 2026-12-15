@@ -59,7 +59,7 @@ Ca permet aux futurs étudiants en TIM de découvrir le programme de manière di
 ![Image 4](https://github.com/user-attachments/assets/c0048051-1970-4245-a3e8-280c0e8c6d5a)
 
 ![Image 5](https://github.com/user-attachments/assets/d9b80040-bdfd-4162-9484-d8f724df406b)
-Généré par ChatGPT
+
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Couleurs froides (contraste bleus et mauves)
     - Quel est le lien avec le projet? Donner une expérience immersive que le les étudiants pourrait vivre dans le programme.
@@ -76,7 +76,7 @@ Généré par ChatGPT
 ![Scène 2](https://github.com/user-attachments/assets/31fbba19-9e95-4a26-a5f1-775081cc1a86)
 
 ![Scène 3](https://github.com/user-attachments/assets/fffdee54-62c1-4568-8b68-ec537020b70d)
-Généré par ChatGPT
+
 
 - Scène 1 : étudiant qui travaille sur son bureau (cadrage, éclairage, son)
 - Scène 2 : étudiant qui photographie dans un studio
@@ -135,10 +135,10 @@ Généré par ChatGPT
 
 - Ce qui rend le projet innovant : Le projet utilise les compétences des étudiants enseignées dans le programme pour promouvoir ce dernier lui même.
 - Ce qui le distingue de la concurrence : Ce projet cherche à faire vivre une expérience immersive au spectateur au lieu de lui simplement transmettre de l'information.
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Pourquoi il pourrait attirer des contributeurs : Le projet permet de mettre en valeur la créativité des étudiants et promouvoir le domaine. Les contributeurs pourront participer à cette réalisation pour encourager l'apprentissage des technologies numériques pour les étudiants.
 
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : ChatGPT, GPT-6.2
