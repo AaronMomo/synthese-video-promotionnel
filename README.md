@@ -61,21 +61,26 @@ Ca permet aux futurs étudiants en TIM de découvrir le programme de manière di
 ![Image 5](https://github.com/user-attachments/assets/d9b80040-bdfd-4162-9484-d8f724df406b)
 
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Couleurs froides (contraste bleus et mauves)
+    - Quel est le lien avec le projet? Donner une expérience immersive que le les étudiants pourrait vivre dans le programme.
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Montserrat ExtraBold et Montserrat Regular
+    - Quel est le lien avec le projet? Ces polices donnent une apparence moderne et professionnelle.
+- Ambiance sonore et musique : Une musique basique et dynamique de promotion
 
 ## 4. Le scénarimage
 
 <!-- Les scènes clés -->
 
-Insérez l'image ici
+![Scène 1](https://github.com/user-attachments/assets/54ec14d9-d192-4fc9-aa3a-ab3c589ae224)
 
-- Scène 1 : ... (cadrage, éclairage, son)
-- Scène 2 : ...
-- Scène 3 : ...
+![Scène 2](https://github.com/user-attachments/assets/31fbba19-9e95-4a26-a5f1-775081cc1a86)
+
+![Scène 3](https://github.com/user-attachments/assets/fffdee54-62c1-4568-8b68-ec537020b70d)
+
+
+- Scène 1 : étudiant qui travaille sur son bureau (cadrage, éclairage, son)
+- Scène 2 : étudiant qui photographie dans un studio
+- Scène 3 : étudiant qui travaille dans un studio d'audio
 
 ## 5. Le plan de développement
 
