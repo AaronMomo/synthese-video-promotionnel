@@ -51,6 +51,9 @@ Ca permet aux futurs étudiants en TIM de découvrir le programme de manière di
 ## 3. La direction artistique (moodboard)
 
 <img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/f97d5049-5a94-479e-b19f-988ea874cfcc" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/8bc43ac5-dab4-4b8d-9cb0-660a30a0d495" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/cd02ad63-17c4-43b9-aa4d-0a944ea3ec5e" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/c0048051-1970-4245-a3e8-280c0e8c6d5a" />
 
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
